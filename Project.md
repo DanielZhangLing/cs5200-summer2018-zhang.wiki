@@ -30,7 +30,7 @@ For all these individual domains, you need to enter from a homepage. For example
 * A user can post a story
 #### Relationships with other users:
 * A user is a parent of a merchant class
-* A user can add other merchants' idea to his favorite
+* A user can add other merchants to his favorite
 ### Merchant:
 #### Goals the Merchant Could Accomplish:
 * Post a story
@@ -42,7 +42,7 @@ For all these individual domains, you need to enter from a homepage. For example
 * A merchant can add a deal to his favorite
 #### Relationships with other users:
 * A merchant is also a user. So it has all the basic features.
-* A merchant can add other users' stories to his favorite.
+* A merchant can add other users to his favorite.
 ### Admin:
 #### Goals the Merchant Could Accomplish:
 * delete a user
