@@ -62,4 +62,4 @@ It's an api provide briefly information about all kinds of spot around the world
 It's wiki's API, I use it as an extension to get more details about a spot according the information of the first API.
 ### [Sygic](https://travel.sygic.com/en/b2b):
 It's also an attractions and travel API. But it charges for more details info. So put here as a substitution.
-## [UML]()
+## [Design]()
